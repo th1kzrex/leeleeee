@@ -1,0 +1,2781 @@
+[
+  {
+    "ID": 36002,
+    "ItemName": "Grenade Launcher",
+    "BuyPrice": 7200.0,
+    "SellPrice": 0.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36124,
+    "ItemName": "Moses",
+    "BuyPrice": 1200.0,
+    "SellPrice": 300.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36125,
+    "ItemName": "NP553 \"Baal\"",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36139,
+    "ItemName": "M349 \"Penumbra\"",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36150,
+    "ItemName": "F-11 \"Fälscher\"",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36331,
+    "ItemName": "Crossbow",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36335,
+    "ItemName": "Merlin",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36336,
+    "ItemName": "Herdsman",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36337,
+    "ItemName": "Herd",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36400,
+    "ItemName": "Devastator",
+    "BuyPrice": 7200.0,
+    "SellPrice": 1800.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36451,
+    "ItemName": "NP9 \"Kinnie\"",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36465,
+    "ItemName": "SSB \"Niku\"",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36516,
+    "ItemName": "NP663 \"Bruteforce\"",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36519,
+    "ItemName": "Antique Moses",
+    "BuyPrice": 1200.0,
+    "SellPrice": 300.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36528,
+    "ItemName": "Flare Gun",
+    "BuyPrice": 2000.0,
+    "SellPrice": 500.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36534,
+    "ItemName": "N4 \"Walnut\"",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36557,
+    "ItemName": "K30 \"Krizzy\"",
+    "BuyPrice": 2000.0,
+    "SellPrice": 500.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36558,
+    "ItemName": "B18 \"Block\"",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36559,
+    "ItemName": "N200 \"Brenter\"",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36563,
+    "ItemName": "Bow",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36564,
+    "ItemName": "JK47 \"Grill\"",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36565,
+    "ItemName": "B50 \"Instructor\"",
+    "BuyPrice": 2000.0,
+    "SellPrice": 500.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36566,
+    "ItemName": "NP5 \"Rattlesnake\"",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36567,
+    "ItemName": "NP5 Suppressor",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36568,
+    "ItemName": "B1 \"Blicky\"",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36569,
+    "ItemName": "NP3 \"Grit\"",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36570,
+    "ItemName": "Sman",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36594,
+    "ItemName": "F-11 \"Fälscher\" [Black]",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36595,
+    "ItemName": "M349 \"Penumbra\" [Black]",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36596,
+    "ItemName": "K30 \"Krizzy\" [Black]",
+    "BuyPrice": 2000.0,
+    "SellPrice": 500.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36597,
+    "ItemName": "N4 \"Walnut\" [Camo]",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36598,
+    "ItemName": "N200 \"Brenter\" [Camo]",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36599,
+    "ItemName": "NP9 \"Kinnie\" [Camo]",
+    "BuyPrice": 1600.0,
+    "SellPrice": 400.0,
+    "Category": "Guns"
+  },
+  {
+    "ID": 36014,
+    "ItemName": "57mm Shells [5nd]",
+    "BuyPrice": 7200.0,
+    "SellPrice": 0.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36130,
+    "ItemName": "7.62mm Magazine [8rnd]",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36131,
+    "ItemName": "7.62mm Box [16rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36140,
+    "ItemName": "5.56mm Box [100rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36151,
+    "ItemName": "5.56mm Drum [60rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36152,
+    "ItemName": "5.56mm Magazine [30rnd]",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36333,
+    "ItemName": "Wooden Arrow",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36334,
+    "ItemName": "Metal Arrow",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36452,
+    "ItemName": "9mm Magazine [20rnd]",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36453,
+    "ItemName": "9mm Box [40rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36454,
+    "ItemName": "9mm Drum [70rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36524,
+    "ItemName": "Buckshot [8rnd]",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36525,
+    "ItemName": "Slug [8rnd]",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36526,
+    "ItemName": "Makeshift Shells [4rnd]",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36527,
+    "ItemName": "Flare",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36560,
+    "ItemName": "Explosive Slug",
+    "BuyPrice": 400.0,
+    "SellPrice": 0.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36571,
+    "ItemName": "40mm Grenade",
+    "BuyPrice": 7200.0,
+    "SellPrice": 0.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36604,
+    "ItemName": "12.7mm Cartridge",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Magazines"
+  },
+  {
+    "ID": 36325,
+    "ItemName": "9mm Ammo Crate [100rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Ammo Crates"
+  },
+  {
+    "ID": 36326,
+    "ItemName": "9mm Ammo Crate [40rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Ammo Crates"
+  },
+  {
+    "ID": 36327,
+    "ItemName": "5.56mm Ammo Crate [80rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Ammo Crates"
+  },
+  {
+    "ID": 36328,
+    "ItemName": "5.56mm Ammo Crate [40rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Ammo Crates"
+  },
+  {
+    "ID": 36329,
+    "ItemName": "7.62mm Ammo Crate [40rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Ammo Crates"
+  },
+  {
+    "ID": 36330,
+    "ItemName": "7.62mm Ammo Crate [60rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Ammo Crates"
+  },
+  {
+    "ID": 36603,
+    "ItemName": "12.7mm Box [10rnd]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Ammo Crates"
+  },
+  {
+    "ID": 36127,
+    "ItemName": "Wooden Moses Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36128,
+    "ItemName": "Refurbished Moses Stock [Tan]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36129,
+    "ItemName": "Refurbished Moses Stock [Black]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36142,
+    "ItemName": "M349 \"Penumbra\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36450,
+    "ItemName": "F-11 \"Fälscher\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36464,
+    "ItemName": "SSB \"Niku\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36533,
+    "ItemName": "N4 \"Walnut\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36536,
+    "ItemName": "N200 \"Brenter\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36537,
+    "ItemName": "JK47 \"Grill\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36538,
+    "ItemName": "K30 \"Krizzy\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36539,
+    "ItemName": "NP5 \"Rattlesnake\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36540,
+    "ItemName": "NP3 \"Grit\" Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36550,
+    "ItemName": "RAID Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36551,
+    "ItemName": "BVL Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36552,
+    "ItemName": "B-3 Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36553,
+    "ItemName": "REAPER Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36554,
+    "ItemName": "DASH-2 Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36555,
+    "ItemName": "K&R Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36581,
+    "ItemName": "NP9 \"Kinnie\"Stock",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36606,
+    "ItemName": "BVL Stock [Black]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36607,
+    "ItemName": "K&R Stock [Black]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36608,
+    "ItemName": "REAPER Stock [Black]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Stocks"
+  },
+  {
+    "ID": 36143,
+    "ItemName": "RAID Muzzle Brake",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36144,
+    "ItemName": "BVL Muzzle Brake",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36145,
+    "ItemName": "B-3 Compensator",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36146,
+    "ItemName": "REAPER Compensator",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36147,
+    "ItemName": "DASH-2 Sound Suppressor",
+    "BuyPrice": 1200.0,
+    "SellPrice": 300.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36148,
+    "ItemName": "K&R Octagon Suppressor",
+    "BuyPrice": 1200.0,
+    "SellPrice": 300.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36149,
+    "ItemName": "K&R Decagon Suppressor",
+    "BuyPrice": 1200.0,
+    "SellPrice": 300.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36517,
+    "ItemName": "DASH-2 Shotgun Suppressor",
+    "BuyPrice": 1200.0,
+    "SellPrice": 300.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36518,
+    "ItemName": "BVL Choke",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Barrels"
+  },
+  {
+    "ID": 36126,
+    "ItemName": "NP553 \"Baal\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36141,
+    "ItemName": "M349 \"Penumbra\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36449,
+    "ItemName": "F-11 \"Fälscher\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36456,
+    "ItemName": "B-3 4x scope",
+    "BuyPrice": 1400.0,
+    "SellPrice": 350.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36457,
+    "ItemName": "RAID 6x scope",
+    "BuyPrice": 2200.0,
+    "SellPrice": 550.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36458,
+    "ItemName": "RAID 8x scope",
+    "BuyPrice": 2800.0,
+    "SellPrice": 700.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36459,
+    "ItemName": "DASH-2 Dot Sight",
+    "BuyPrice": 1000.0,
+    "SellPrice": 250.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36514,
+    "ItemName": "DASH-2 Holo Sight",
+    "BuyPrice": 1000.0,
+    "SellPrice": 250.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36541,
+    "ItemName": "N200 \"Brenter\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36542,
+    "ItemName": "K30 \"Krizzy\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36543,
+    "ItemName": "JK47 \"Grill\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36544,
+    "ItemName": "NP5 \"Rattlesnake\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36545,
+    "ItemName": "NP3 \"Grit\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36547,
+    "ItemName": "Makeshift 5x Scope",
+    "BuyPrice": 1800.0,
+    "SellPrice": 450.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36548,
+    "ItemName": "Makeshift Sight",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36577,
+    "ItemName": "N4 \"Walnut\" Iron Sights",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Sights"
+  },
+  {
+    "ID": 36440,
+    "ItemName": "Tactical Bayonet",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36441,
+    "ItemName": "Stubby Grip",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36442,
+    "ItemName": "RAID Bipod",
+    "BuyPrice": 1000.0,
+    "SellPrice": 250.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36443,
+    "ItemName": "RAID Bipod [Folded]",
+    "BuyPrice": 1000.0,
+    "SellPrice": 250.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36444,
+    "ItemName": "F-11 Bipod",
+    "BuyPrice": 1000.0,
+    "SellPrice": 250.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36445,
+    "ItemName": "F-11 [Folded]",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36446,
+    "ItemName": "REAPER Vertical Grip",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36447,
+    "ItemName": "K&R Horizontal Grip",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36448,
+    "ItemName": "BVL Tilted Grip",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36455,
+    "ItemName": "K&R Hand Stop",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36460,
+    "ItemName": "Tactical Light",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36461,
+    "ItemName": "Tactical Laser [Tan]",
+    "BuyPrice": 600.0,
+    "SellPrice": 150.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36462,
+    "ItemName": "Tactical Rangefinder",
+    "BuyPrice": 4800.0,
+    "SellPrice": 1200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36463,
+    "ItemName": "Tactical Laser [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 150.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36546,
+    "ItemName": "Makeshift Grip",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36549,
+    "ItemName": "Makeshift Tactical Light",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36556,
+    "ItemName": "Block Upgrade Kit",
+    "BuyPrice": 800.0,
+    "SellPrice": 200.0,
+    "Category": "Grips & Tacticals"
+  },
+  {
+    "ID": 36028,
+    "ItemName": "Axe",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36029,
+    "ItemName": "Wooden Pickaxe",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36030,
+    "ItemName": "Wooden Axe",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36032,
+    "ItemName": "Pickaxe",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36038,
+    "ItemName": "Chainsaw",
+    "BuyPrice": 2400.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36039,
+    "ItemName": "Jackhammer",
+    "BuyPrice": 2400.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36086,
+    "ItemName": "Saw",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36367,
+    "ItemName": "Flashlight",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36374,
+    "ItemName": "Frying Pan",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36375,
+    "ItemName": "Officers Sword",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36376,
+    "ItemName": "Saucepan",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36377,
+    "ItemName": "Hunting Knife",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36378,
+    "ItemName": "Field Knife",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36379,
+    "ItemName": "Broom",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36380,
+    "ItemName": "Nightstick",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36381,
+    "ItemName": "Baton",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36382,
+    "ItemName": "Chef's Knife",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36395,
+    "ItemName": "Bone Saw",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36396,
+    "ItemName": "Snow Shovel",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36410,
+    "ItemName": "Axe",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36413,
+    "ItemName": "Drill",
+    "BuyPrice": 2400.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36582,
+    "ItemName": "Cotton Swab",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36583,
+    "ItemName": "Q-Tip",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36632,
+    "ItemName": "Moral Accord",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Melee"
+  },
+  {
+    "ID": 36043,
+    "ItemName": "Military Helmet",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36053,
+    "ItemName": "Police Helmet",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36106,
+    "ItemName": "Navy Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36107,
+    "ItemName": "Black Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36108,
+    "ItemName": "Green Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36109,
+    "ItemName": "Orange Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36110,
+    "ItemName": "Pink Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36111,
+    "ItemName": "Red Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36112,
+    "ItemName": "White Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36113,
+    "ItemName": "Yellow Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36114,
+    "ItemName": "Blue Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36115,
+    "ItemName": "Aqua Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36116,
+    "ItemName": "Purple Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36160,
+    "ItemName": "Mercenary Helmet",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36161,
+    "ItemName": "SWAT Helmet",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36166,
+    "ItemName": "HAZE Helmet",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36167,
+    "ItemName": "Firefighter Helmet",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36169,
+    "ItemName": "Construction Helmet",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36185,
+    "ItemName": "Touque [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36186,
+    "ItemName": "Touque [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36187,
+    "ItemName": "Touque [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36188,
+    "ItemName": "Touque [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36189,
+    "ItemName": "Touque [Blue]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36218,
+    "ItemName": "Swat Helmet [Open]",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36219,
+    "ItemName": "Mercenary Helmet [Open]",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36303,
+    "ItemName": "Mercenary Helmet [Tan]",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36304,
+    "ItemName": "Mercenary Helmet [Tan] [Open]",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36316,
+    "ItemName": "Farmer Hat [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36317,
+    "ItemName": "Farmer Hat [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36318,
+    "ItemName": "Farmer Hat [Brown]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36383,
+    "ItemName": "Fisherman Hat",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36529,
+    "ItemName": "Powerplant Helmet",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36576,
+    "ItemName": "Intelligence Cap",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36619,
+    "ItemName": "Rainbow Beret",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36620,
+    "ItemName": "Leather Ushanka",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36625,
+    "ItemName": "PMC Helmet",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36626,
+    "ItemName": "PMC Helmet [Open]",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36648,
+    "ItemName": "PMC Helmet Mk.II",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36649,
+    "ItemName": "PMC Helmet Mk.II [Open]",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Hats"
+  },
+  {
+    "ID": 36041,
+    "ItemName": "Gasmask",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Masks"
+  },
+  {
+    "ID": 36047,
+    "ItemName": "Military Balaclava",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Masks"
+  },
+  {
+    "ID": 36466,
+    "ItemName": "Biohazard Hood",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Masks"
+  },
+  {
+    "ID": 36592,
+    "ItemName": "Black Balaclava",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Masks"
+  },
+  {
+    "ID": 36031,
+    "ItemName": "Military Nightvision",
+    "BuyPrice": 4800.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36051,
+    "ItemName": "Glasses",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36057,
+    "ItemName": "Snorkel",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36058,
+    "ItemName": "Snorkel",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36059,
+    "ItemName": "Snorkel",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36060,
+    "ItemName": "Snorkel",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36061,
+    "ItemName": "Snorkel",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36093,
+    "ItemName": "Monocle",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36366,
+    "ItemName": "Headlamp",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36468,
+    "ItemName": "Military Nightvision [Tan]",
+    "BuyPrice": 4800.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36469,
+    "ItemName": "Civilian Nightvision",
+    "BuyPrice": 4800.0,
+    "SellPrice": 0.0,
+    "Category": "Glasses"
+  },
+  {
+    "ID": 36042,
+    "ItemName": "Military Vest",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36052,
+    "ItemName": "Police Vest",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36162,
+    "ItemName": "Mercenary Vest",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36163,
+    "ItemName": "SWAT Vest",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36165,
+    "ItemName": "HAZE Vest",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36168,
+    "ItemName": "Civilian Vest",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36197,
+    "ItemName": "Sweater Vest [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36198,
+    "ItemName": "Sweater Vest [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36199,
+    "ItemName": "Sweater Vest [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36200,
+    "ItemName": "Sweater Vest [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36201,
+    "ItemName": "Sweater Vest [Blue]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36202,
+    "ItemName": "Cotton Vest [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36203,
+    "ItemName": "Cotton Vest [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36204,
+    "ItemName": "Cotton Vest [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36205,
+    "ItemName": "Cotton Vest [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36206,
+    "ItemName": "Cotton Vest [Blue]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36305,
+    "ItemName": "Mercenary Vest [Tan]",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36388,
+    "ItemName": "Leather Vest",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36530,
+    "ItemName": "Powerplant Vest",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36624,
+    "ItemName": "PMC Vest",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36647,
+    "ItemName": "PMC Vest Mk.II",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Vests"
+  },
+  {
+    "ID": 36048,
+    "ItemName": "Military Backpack",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36054,
+    "ItemName": "Police Backpack",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36062,
+    "ItemName": "Diving Tank",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36158,
+    "ItemName": "Mercenary Backpack",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36159,
+    "ItemName": "SWAT Backpack",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36207,
+    "ItemName": "School Backpack [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36208,
+    "ItemName": "School Backpack [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36209,
+    "ItemName": "School Backpack [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36210,
+    "ItemName": "School Backpack [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36211,
+    "ItemName": "School Backpack [Blue]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36212,
+    "ItemName": "Hiking Backpack [Khaki]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36213,
+    "ItemName": "Hiking Backpack [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36214,
+    "ItemName": "Hiking Backpack [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36215,
+    "ItemName": "Hiking Backpack [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36216,
+    "ItemName": "Hiking Backpack [Brown]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36389,
+    "ItemName": "Cloth Pack Mk.I",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36390,
+    "ItemName": "Cloth Pack Mk.II",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36391,
+    "ItemName": "Cloth Pack Mk.III",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36392,
+    "ItemName": "Cloth Pack Mk.IV",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36471,
+    "ItemName": "Mercenary Backpack [Tan]",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36623,
+    "ItemName": "PMC Backpack",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Backpacks"
+  },
+  {
+    "ID": 36044,
+    "ItemName": "Military Top",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36056,
+    "ItemName": "Police Top",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36154,
+    "ItemName": "Mercenary Top",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36157,
+    "ItemName": "SWAT Top",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36171,
+    "ItemName": "HAZE Top",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36173,
+    "ItemName": "Firefighter Top",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36175,
+    "ItemName": "Construction Top [Yellow]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36177,
+    "ItemName": "Construction Top [Orange]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36180,
+    "ItemName": "Sweater [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36181,
+    "ItemName": "Sweater [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36182,
+    "ItemName": "Sweater [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36183,
+    "ItemName": "Sweater [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36184,
+    "ItemName": "Sweater [Blue]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36307,
+    "ItemName": "Farmer Top [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36308,
+    "ItemName": "Farmer Top [Blue Plaid]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36313,
+    "ItemName": "Farmer Top [Tan Plaid]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36314,
+    "ItemName": "Farmer Top [Grey Plaid]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36315,
+    "ItemName": "Farmer Top [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36319,
+    "ItemName": "Torn T-shirt [Red]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36323,
+    "ItemName": "Torn T-shirt [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36324,
+    "ItemName": "Torn T-shirt [Blue]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36385,
+    "ItemName": "Fisherman Top",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36386,
+    "ItemName": "Leather Top",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36394,
+    "ItemName": "Scrub Top",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36473,
+    "ItemName": "Mercenary Top [Tan]",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36532,
+    "ItemName": "Powerplant Top",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36575,
+    "ItemName": "Intelligence Top",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36622,
+    "ItemName": "PMC Top",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36646,
+    "ItemName": "PMC Top Mk.II",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Shirts"
+  },
+  {
+    "ID": 36046,
+    "ItemName": "Military Bottom",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36055,
+    "ItemName": "Police Bottom",
+    "BuyPrice": 1200.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36153,
+    "ItemName": "Mercenary Bottom",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36156,
+    "ItemName": "SWAT Bottom",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36170,
+    "ItemName": "HAZE Bottom",
+    "BuyPrice": 1800.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36172,
+    "ItemName": "Firefighter Bottom",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36174,
+    "ItemName": "Construction Bottom [Yellow]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36176,
+    "ItemName": "Construction Bottom [Orange]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36190,
+    "ItemName": "Sweatpants [Khaki]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36191,
+    "ItemName": "Sweatpants [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36192,
+    "ItemName": "Sweatpants [White]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36193,
+    "ItemName": "Sweatpants [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36194,
+    "ItemName": "Sweatpants [Brown]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36306,
+    "ItemName": "Farmer Overalls [Jeans]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36309,
+    "ItemName": "Farmer Overalls [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36310,
+    "ItemName": "Farmer Overalls [Olive]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36311,
+    "ItemName": "Farmer Overalls [Blue]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36312,
+    "ItemName": "Farmer Overalls [Grey]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36320,
+    "ItemName": "Torn Bottoms [Khaki]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36321,
+    "ItemName": "Torn Bottoms [Black]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36322,
+    "ItemName": "Torn Bottoms [Brown]",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36384,
+    "ItemName": "Fisherman Overalls",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36387,
+    "ItemName": "Leather Bottom",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36393,
+    "ItemName": "Scrub Bottom",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36531,
+    "ItemName": "Powerplant Bottoms",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36574,
+    "ItemName": "Intelligence Bottom",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36621,
+    "ItemName": "PMC Bottom",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36645,
+    "ItemName": "PMC Bottom Mk.II",
+    "BuyPrice": 2800.0,
+    "SellPrice": 0.0,
+    "Category": "Pants"
+  },
+  {
+    "ID": 36009,
+    "ItemName": "Copper Coil",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36010,
+    "ItemName": "Industrial Coil",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36011,
+    "ItemName": "Scrap Metal",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36012,
+    "ItemName": "Military Drive",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36015,
+    "ItemName": "Polaris Rose",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36016,
+    "ItemName": "Wood",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36017,
+    "ItemName": "Cyan Crystal",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36045,
+    "ItemName": "Cloth",
+    "BuyPrice": 400.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36050,
+    "ItemName": "Broken Gasmask",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36084,
+    "ItemName": "Leather",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36085,
+    "ItemName": "Leather Bundle",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36088,
+    "ItemName": "Rope",
+    "BuyPrice": 400.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36092,
+    "ItemName": "Mechanical Lotus",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36121,
+    "ItemName": "Metal Chunks",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36155,
+    "ItemName": "Bevlar",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36164,
+    "ItemName": "Biohazard Fibers",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36195,
+    "ItemName": "Armored Plates",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36196,
+    "ItemName": "Paint Bucket",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36284,
+    "ItemName": "Tape",
+    "BuyPrice": 400.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36355,
+    "ItemName": "Metal Sheet",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36356,
+    "ItemName": "Gun Oil",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36358,
+    "ItemName": "Cotton Wool",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36370,
+    "ItemName": "Gunpowder",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36402,
+    "ItemName": "Sentry Barrel",
+    "BuyPrice": 3600.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36403,
+    "ItemName": "Sentry Engine",
+    "BuyPrice": 3600.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36404,
+    "ItemName": "Sentry Receiver",
+    "BuyPrice": 3600.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36474,
+    "ItemName": "Log",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36586,
+    "ItemName": "Biohazard Roll",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36605,
+    "ItemName": "Can",
+    "BuyPrice": 400.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36618,
+    "ItemName": "Gun Parts",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36641,
+    "ItemName": "Gun Oil Bundle",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36642,
+    "ItemName": "Large Bevlar Coil",
+    "BuyPrice": 3600.0,
+    "SellPrice": 900.0,
+    "Category": "Crafting Materials"
+  },
+  {
+    "ID": 36001,
+    "ItemName": "Phone",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36006,
+    "ItemName": "Smoke Grenade",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36035,
+    "ItemName": "Fishing Rod",
+    "BuyPrice": 800.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36036,
+    "ItemName": "Wooden Rod",
+    "BuyPrice": 800.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36037,
+    "ItemName": "Seaward Fisher",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36040,
+    "ItemName": "Sharps fishingrod",
+    "BuyPrice": 800.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36049,
+    "ItemName": "Filter",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36064,
+    "ItemName": "Message in a bottle",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36065,
+    "ItemName": "Torn Note",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36077,
+    "ItemName": "Jerry Can",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36078,
+    "ItemName": "Large Jerry Can",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36087,
+    "ItemName": "Makeshift Jerry Can",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36090,
+    "ItemName": "Blowtorch",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36091,
+    "ItemName": "Wrench",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36101,
+    "ItemName": "Bronze Coin",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36102,
+    "ItemName": "Silver Coins",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36103,
+    "ItemName": "Gold Coins",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36104,
+    "ItemName": "Gold Nugget",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36105,
+    "ItemName": "Gold Ingot",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36118,
+    "ItemName": "Fertilizer",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36123,
+    "ItemName": "XP Book",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36179,
+    "ItemName": "Carjack",
+    "BuyPrice": 2400.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36260,
+    "ItemName": "Pure Pearl",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36261,
+    "ItemName": "Daylight Pearl",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36262,
+    "ItemName": "Dawn Pearl",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36263,
+    "ItemName": "Dusk Pearl",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36264,
+    "ItemName": "Midnight Pearl",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36341,
+    "ItemName": "Binoculars [8x]",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36342,
+    "ItemName": "Binoculars [16x]",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36368,
+    "ItemName": "Detonator",
+    "BuyPrice": 9600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36373,
+    "ItemName": "Parachute",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36397,
+    "ItemName": "GPS",
+    "BuyPrice": 1000.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36398,
+    "ItemName": "Compass",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36399,
+    "ItemName": "Chart",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36408,
+    "ItemName": "Makeshift Canteen",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36409,
+    "ItemName": "Canteen",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36411,
+    "ItemName": "Flashbang",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36412,
+    "ItemName": "Grenade",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36467,
+    "ItemName": "Snowball",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36470,
+    "ItemName": "Wooden Lockbox",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36578,
+    "ItemName": "Energized Snowball",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36561,
+    "ItemName": "Key",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36562,
+    "ItemName": "Key Blueprint",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36580,
+    "ItemName": "Stealy Wheely Automobiley",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36585,
+    "ItemName": "Vehicle Battery",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36587,
+    "ItemName": "Military Crate",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36601,
+    "ItemName": "Blue Intelligence",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36602,
+    "ItemName": "Black Intelligence",
+    "BuyPrice": 600.0,
+    "SellPrice": 0.0,
+    "Category": "Tools & Quest Items"
+  },
+  {
+    "ID": 36066,
+    "ItemName": "Raw Fish Meat",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36067,
+    "ItemName": "Cooked Fish Meat",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36068,
+    "ItemName": "Sakhalin Fish",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36069,
+    "ItemName": "Highland Fish",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36070,
+    "ItemName": "Clownfish",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36071,
+    "ItemName": "Goldfish",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36072,
+    "ItemName": "Black Sakana",
+    "BuyPrice": 320.0,
+    "SellPrice": 0.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36073,
+    "ItemName": "Trout",
+    "BuyPrice": 320.0,
+    "SellPrice": 0.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36074,
+    "ItemName": "Salmon",
+    "BuyPrice": 320.0,
+    "SellPrice": 0.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36075,
+    "ItemName": "Eel",
+    "BuyPrice": 320.0,
+    "SellPrice": 0.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36076,
+    "ItemName": "Swordfish",
+    "BuyPrice": 400.0,
+    "SellPrice": 100.0,
+    "Category": "Edible"
+  },
+  {
+    "ID": 36013,
+    "ItemName": "Cream Offender",
+    "BuyPrice": 4800.0,
+    "SellPrice": 0.0,
+    "Category": "Vehicles"
+  },
+  {
+    "ID": 36018,
+    "ItemName": "Cream Traveler",
+    "BuyPrice": 6400.0,
+    "SellPrice": 0.0,
+    "Category": "Vehicles"
+  },
+  {
+    "ID": 36019,
+    "ItemName": "Red Traveler",
+    "BuyPrice": 6400.0,
+    "SellPrice": 0.0,
+    "Category": "Vehicles"
+  },
+  {
+    "ID": 36020,
+    "ItemName": "White Traveler",
+    "BuyPrice": 6400.0,
+    "SellPrice": 0.0,
+    "Category": "Vehicles"
+  },
+  {
+    "ID": 36021,
+    "ItemName": "Expeditioner",
+    "BuyPrice": 8000.0,
+    "SellPrice": 0.0,
+    "Category": "Vehicles"
+  },
+  {
+    "ID": 36022,
+    "ItemName": "Grey Scout",
+    "BuyPrice": 4800.0,
+    "SellPrice": 0.0,
+    "Category": "Vehicles"
+  },
+  {
+    "ID": 36023,
+    "ItemName": "Scout Police",
+    "BuyPrice": 4800.0,
+    "SellPrice": 0.0,
+    "Category": "Vehicles"
+  }
+]
